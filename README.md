@@ -80,14 +80,16 @@ Derlenmiş APK dosyaları **Releases** bölümünden indirilebilir. Play Store v
 
 - [ ] Yer imleri (henüz kararlı değil)
 
-- [ ] İzleyici/reklam engelleme (geliştirme aşamasında, henüz kararlı değil)
+- [x] İzleyici engelleme (varsayılan olarak açık, Ayarlar'dan kapatılabilir)
+
+- [ ] Reklam engelleme (geliştirme aşamasında, henüz kararlı değil)
 
 - [ ] İndirme yöneticisi (geliştirme aşamasında, henüz kararlı değil)
 
 
 ## Bilinen Kısıtlar
 
-Proje aktif geliştirme aşamasında. Yer imleri henüz işlevsel değil, izleyici engelleme özelliği test edilip stabilite sorunları nedeniyle geri alındı.
+Proje aktif geliştirme aşamasında. Yer imleri henüz işlevsel değil.
 
 ---
 
@@ -119,5 +121,5 @@ Ayrıca [GitHub Issues](https://github.com/Darkstone-Studio/WardenBrowser/issues
 
 ## License
 
-Bu proje [PolyForm Noncommercial License 1.0.0](LICENSE.md) ile lisanslanmıştır.
+Bu proje [PolyForm Noncommercial License 1.0.0](LICENSE) ile lisanslanmıştır.
 Ticari kullanım (satış, yeniden satış veya ücretli dağıtım dahil) izin verilmemektedir.
